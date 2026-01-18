@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Contact</title>
+    <link rel="stylesheet" href="../css/stylepages.css" />
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f6f8;
+        margin: 0;
+        padding: 0;
+      }
+
+      header {
+        background-color: #1f3c88;
+        color: white;
+        text-align: center;
+        padding: 25px;
+      }
+
+      section {
+        max-width: 600px;
+        margin: 30px auto;
+        background: white;
+        padding: 25px;
+        border-radius: 8px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      }
+
+      h2 {
+        color: #1f3c88;
+        border-bottom: 2px solid #1f3c88;
+        padding-bottom: 5px;
+        margin-bottom: 20px;
+        text-align: center;
+      }
+
+      form label {
+        display: block;
+        margin-bottom: 5px;
+        font-weight: bold;
+      }
+
+      form input,
+      form textarea {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        resize: vertical;
+      }
+
+      form button {
+        background-color: #1f3c88;
+        color: white;
+        border: none;
+        padding: 12px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 16px;
+      }
+
+      form button:hover {
+        background-color: #003366;
+      }
+
+      footer {
+        width: 100%;
+        background-color: #003366;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 30px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Contactez-moi</h1>
+      <p>Remplissez le formulaire ci-dessous pour m’envoyer un message</p>
+    </header>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="parcours.html">Parcours</a></li>
+        <li><a href="competences.html">Compétences</a></li>
+        <li><a href="stages.html">Stages</a></li>
+        <li><a href="formations.html">formations</a></li>
+        <li><a href="matieres.html">Projets</a></li>
+        <li><a href="passions.html">Passions</a></li>
+        <li><a href="quizz.html">Quiz</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="temoignages_IIT.html">Temoignages_IIT</a></li>
+      </ul>
+    </nav>
+
+    <section>
+      <h2>Formulaire de contact</h2>
+      <form id="contactForm">
+        <label for="nom">Nom :</label>
+        <input type="text" id="nom" name="nom" required />
+
+        <label for="prenom">Prénom :</label>
+        <input type="text" id="prenom" name="prenom" required />
+
+        <label for="email">Email :</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="sujet">Sujet :</label>
+        <input type="text" id="sujet" name="sujet" required />
+
+        <label for="message">Message :</label>
+        <textarea id="message" name="message" rows="6" required></textarea>
+
+        <button type="submit">Envoyer</button>
+      </form>
+    </section>
+
+    <footer>
+      <p>© 2026 – Portfolio personnel</p>
+    </footer>
+  </body>
+</html>

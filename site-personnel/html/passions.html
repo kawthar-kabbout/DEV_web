@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Passions et qualités</title>
+    <link rel="stylesheet" href="../css/stylepages.css" />
+    <style>
+      .passion {
+        margin-bottom: 40px;
+      }
+
+      .passion h3 {
+        color: #1f3c88;
+        margin-bottom: 15px;
+      }
+
+      .galerie {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+      }
+
+      .galerie img {
+        width: calc(33% - 10px); /* 3 images par ligne */
+        border-radius: 8px;
+        object-fit: cover;
+        height: 150px;
+        transition: transform 0.3s, box-shadow 0.3s;
+        cursor: pointer;
+      }
+
+      .galerie img:hover {
+        transform: scale(1.05);
+        box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+      }
+
+      .qualites {
+        background: white;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      }
+
+      .qualites ul {
+        list-style-type: square;
+        padding-left: 20px;
+      }
+
+      .qualites li {
+        margin: 8px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Passions et qualités</h1>
+      <p>Mes passions, sports préférés et mes qualités personnelles</p>
+    </header>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="parcours.html">Parcours</a></li>
+        <li><a href="competences.html">Compétences</a></li>
+        <li><a href="stages.html">Stages</a></li>
+        <li><a href="formations.html">formations</a></li>
+        <li><a href="matieres.html">Projets</a></li>
+        <li><a href="passions.html">Passions</a></li>
+        <li><a href="quizz.html">Quiz</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="temoignages_IIT.html">Temoignages_IIT</a></li>
+      </ul>
+    </nav>
+
+    <section>
+      <h2>Mes passions et sports préférés</h2>
+
+      <!-- Voyages -->
+      <div class="passion">
+        <h3>Voyages</h3>
+        <div class="galerie">
+          <img src="../images/1 (2).jpg" alt="Voyage 1" />
+          <img src="../images/2.jpg" alt="Voyage 2" />
+          <img src="../images/3 (2).jpg" alt="Voyage 3" />
+        </div>
+      </div>
+
+      <!-- Photographie -->
+      <div class="passion">
+        <h3>Photographie</h3>
+        <div class="galerie">
+          <img src="../images/7.jpg" alt="Photo 1" />
+          <img src="../images/4.jpg" alt="Photo 2" />
+          <img src="../images/6.jpg" alt="Photo 3" />
+        </div>
+      </div>
+
+      <!-- Sport -->
+      <div class="passion">
+        <h3>Sport</h3>
+        <div class="galerie">
+          <img src="../images/333.jpg" alt="Sport 1" />
+        </div>
+      </div>
+
+      <h2>Mes qualités</h2>
+      <div class="qualites">
+        <ul>
+          <li>Organisation et rigueur</li>
+          <li>Esprit d’équipe</li>
+          <li>Créativité et curiosité</li>
+          <li>Responsabilité et autonomie</li>
+          <li>Capacité à apprendre rapidement</li>
+        </ul>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 – Portfolio personnel</p>
+    </footer>
+  </body>
+</html>

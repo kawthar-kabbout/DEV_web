@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Quizz Informatique</title>
+    <link rel="stylesheet" href="../css/stylepages.css" />
+    <style>
+      h2 {
+        color: #1f3c88;
+        border-bottom: 2px solid #1f3c88;
+        padding-bottom: 5px;
+        margin-bottom: 20px;
+      }
+
+      .question {
+        margin-bottom: 20px;
+      }
+
+      .question p {
+        font-weight: bold;
+      }
+
+      .reponses label {
+        display: block;
+        margin: 5px 0;
+        cursor: pointer;
+      }
+
+      button {
+        background-color: #1f3c88;
+        color: white;
+        border: none;
+        padding: 12px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 16px;
+      }
+
+      button:hover {
+        background-color: #003366;
+      }
+
+      #resultat {
+        margin-top: 20px;
+        padding: 15px;
+        background-color: #e0e6f0;
+        border-radius: 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Quizz Informatique</h1>
+      <p>Testez vos connaissances en informatique</p>
+    </header>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="parcours.html">Parcours</a></li>
+        <li><a href="competences.html">Compétences</a></li>
+        <li><a href="stages.html">Stages</a></li>
+        <li><a href="formations.html">formations</a></li>
+        <li><a href="matieres.html">Projets</a></li>
+        <li><a href="passions.html">Passions</a></li>
+        <li><a href="quizz.html">Quiz</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="temoignages_IIT.html">Temoignages_IIT</a></li>
+      </ul>
+    </nav>
+
+    <section>
+      <h2>Répondez aux questions ci-dessous :</h2>
+
+      <form id="quizzForm">
+        <!-- Question 1 -->
+        <div class="question">
+          <p>
+            1. Quel langage est utilisé pour le développement Web côté client ?
+          </p>
+          <div class="reponses">
+            <label><input type="radio" name="q1" value="0" /> Python</label>
+            <label><input type="radio" name="q1" value="1" /> JavaScript</label>
+            <label><input type="radio" name="q1" value="0" /> C++</label>
+          </div>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="question">
+          <p>2. Quel SGBD est non relationnel ?</p>
+          <div class="reponses">
+            <label><input type="radio" name="q2" value="1" /> MongoDB</label>
+            <label><input type="radio" name="q2" value="0" /> MySQL</label>
+            <label><input type="radio" name="q2" value="0" /> Oracle</label>
+          </div>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="question">
+          <p>
+            3. Quel framework est utilisé pour le développement mobile avec Dart
+            ?
+          </p>
+          <div class="reponses">
+            <label><input type="radio" name="q3" value="1" /> Flutter</label>
+            <label><input type="radio" name="q3" value="0" /> Angular</label>
+            <label><input type="radio" name="q3" value="0" /> Laravel</label>
+          </div>
+        </div>
+
+        <!-- Question 4 -->
+        <div class="question">
+          <p>4. Quelle commande permet de créer un nouveau projet React ?</p>
+          <div class="reponses">
+            <label
+              ><input type="radio" name="q4" value="1" /> npx
+              create-react-app</label
+            >
+            <label
+              ><input type="radio" name="q4" value="0" /> npm init vue</label
+            >
+            <label
+              ><input type="radio" name="q4" value="0" /> npx
+              create-angular-app</label
+            >
+          </div>
+        </div>
+
+        <!-- Question 5 -->
+        <div class="question">
+          <p>5. HTML est un langage de :</p>
+          <div class="reponses">
+            <label
+              ><input type="radio" name="q5" value="1" /> Balises et
+              structure</label
+            >
+            <label
+              ><input type="radio" name="q5" value="0" /> Programmation orientée
+              objet</label
+            >
+            <label
+              ><input type="radio" name="q5" value="0" /> Base de données</label
+            >
+          </div>
+        </div>
+
+        <!-- Question 6 -->
+        <div class="question">
+          <p>6. Quel protocole est utilisé pour sécuriser les sites Web ?</p>
+          <div class="reponses">
+            <label><input type="radio" name="q6" value="1" /> HTTPS</label>
+            <label><input type="radio" name="q6" value="0" /> HTTP</label>
+            <label><input type="radio" name="q6" value="0" /> FTP</label>
+          </div>
+        </div>
+
+        <!-- Question 7 -->
+        <div class="question">
+          <p>
+            7. Quel langage est principalement utilisé côté serveur dans le
+            projet Web que vous avez fait ?
+          </p>
+          <div class="reponses">
+            <label
+              ><input type="radio" name="q7" value="1" /> Node.js / PHP</label
+            >
+            <label><input type="radio" name="q7" value="0" /> C#</label>
+            <label
+              ><input type="radio" name="q7" value="0" /> JavaScript
+              seulement</label
+            >
+          </div>
+        </div>
+
+        <!-- Question 8 -->
+        <div class="question">
+          <p>8. Quel type de base de données utilise SQL ?</p>
+          <div class="reponses">
+            <label
+              ><input type="radio" name="q8" value="1" /> Relationnelle</label
+            >
+            <label
+              ><input type="radio" name="q8" value="0" /> Non
+              relationnelle</label
+            >
+            <label><input type="radio" name="q8" value="0" /> Objet</label>
+          </div>
+        </div>
+
+        <!-- Question 9 -->
+        <div class="question">
+          <p>9. Quelle technologie front-end utilise le langage Dart ?</p>
+          <div class="reponses">
+            <label><input type="radio" name="q9" value="1" /> Flutter</label>
+            <label><input type="radio" name="q9" value="0" /> React</label>
+            <label><input type="radio" name="q9" value="0" /> Laravel</label>
+          </div>
+        </div>
+
+        <!-- Question 10 -->
+        <div class="question">
+          <p>10. Bootstrap est utilisé pour :</p>
+          <div class="reponses">
+            <label
+              ><input type="radio" name="q10" value="1" /> Styliser et rendre
+              les pages responsives</label
+            >
+            <label
+              ><input type="radio" name="q10" value="0" /> Gérer les bases de
+              données</label
+            >
+            <label
+              ><input type="radio" name="q10" value="0" /> Développer le
+              backend</label
+            >
+          </div>
+        </div>
+
+        <button type="button" onclick="calculerNote()">Valider</button>
+      </form>
+
+      <div id="resultat"></div>
+    </section>
+
+    <footer>
+      <p>© 2026 – Portfolio personnel</p>
+    </footer>
+
+    <script>
+      function calculerNote() {
+        const form = document.getElementById("quizzForm");
+        let score = 0;
+        let total = 10;
+
+        // Tableau des réponses correctes (1 = correct, 0 = incorrect)
+        for (let i = 1; i <= total; i++) {
+          let reponse = form["q" + i].value;
+          score += parseInt(reponse);
+        }
+
+        // Affichage du résultat
+        const resultatDiv = document.getElementById("resultat");
+        resultatDiv.innerHTML = `<h3>Votre score : ${score} / ${total}</h3>`;
+
+        // Affichage des réponses correctes
+        let bonnesReponses = `
+    <h4>Réponses correctes :</h4>
+    <ol>
+        <li>JavaScript</li>
+        <li>MongoDB</li>
+        <li>Flutter</li>
+        <li>npx create-react-app</li>
+        <li>Balises et structure</li>
+        <li>HTTPS</li>
+        <li>Node.js / PHP</li>
+        <li>Relationnelle</li>
+        <li>Flutter</li>
+        <li>Styliser et rendre les pages responsives</li>
+    </ol>
+    `;
+        resultatDiv.innerHTML += bonnesReponses;
+      }
+    </script>
+  </body>
+</html>
